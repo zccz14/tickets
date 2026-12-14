@@ -22,10 +22,10 @@ importers:
         version: 5.105.0(@types/react@19.3.0)(react@19.3.1)
       '@zccz14/cybion-components':
         specifier: ^0.1.2
-        version: 0.1.2(@tanstack/react-query@5.105.0(@types/react@19.3.0)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(@zccz14/ux@0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.2(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 0.1.2(@tanstack/react-query@5.105.0(@types/react@19.3.0)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(@zccz14/ux@0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@zccz14/ux':
         specifier: 0.7.4
-        version: 0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.2(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       auth-mini:
         specifier: ^0.4.14
         version: 0.4.14
@@ -39,8 +39,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       linkit-react-components:
-        specifier: 0.6.2
-        version: 0.6.2(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 0.6.5
+        version: 0.6.5(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       lucide-react:
         specifier: ^1.24.0
         version: 1.64.0(@types/react@19.3.0)(react@19.3.1)
@@ -2320,8 +2320,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  linkit-react-components@0.6.2:
-    resolution: {integrity: sha512-4Y7ZQts3lQFs3rbV/KGN4L7mLFYbpr8HIgqcLCRsznRx21tPY76LxIvoxPCVMN+JpTVeBgTYVm9NoxajUFMMpA==}
+  linkit-react-components@0.6.5:
+    resolution: {integrity: sha512-aTnY9aRuV3BLpdR7mWnbbhYClh/jyNcWRTZQDhVsBcUaAsNcErplC/+j36rNrW/y1oq7AHZCXFhLMogpXZ92xg==}
     engines: {node: '>=20.10.0'}
     peerDependencies:
       '@base-ui/react': ^1.6.0
@@ -4560,12 +4560,12 @@ snapshots:
       '@rolldown/pluginutils': 1.0.1
       vite: 8.3.5(@types/node@24.19.2)(jiti@2.7.0)
 
-  '@zccz14/cybion-components@0.1.2(@tanstack/react-query@5.105.0(@types/react@19.3.0)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(@zccz14/ux@0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.2(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@zccz14/cybion-components@0.1.2(@tanstack/react-query@5.105.0(@types/react@19.3.0)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(@zccz14/ux@0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@base-ui/react': 1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@shadcn/react': 0.2.1(@types/react@19.3.0)(react@19.3.1)
       '@tanstack/react-query': 5.105.0(@types/react@19.3.0)(react@19.3.1)
-      '@zccz14/ux': 0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.2(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@zccz14/ux': 0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
       embla-carousel-react: 8.6.0(react@19.3.1)
@@ -4580,11 +4580,11 @@ snapshots:
       - '@types/react-dom'
       - date-fns
 
-  '@zccz14/ux@0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.2(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@zccz14/ux@0.7.4(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@base-ui/react': 1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       katex: 0.16.47
-      linkit-react-components: 0.6.2(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      linkit-react-components: 0.6.5(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       mermaid: 11.17.2
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -5409,7 +5409,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  linkit-react-components@0.6.2(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(auth-mini-react-components@0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(lucide-react@1.64.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@base-ui/react': 1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       auth-mini-react-components: 0.6.10(@types/react@19.3.0)(auth-mini@0.4.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
